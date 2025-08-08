@@ -14,8 +14,8 @@ local JobId = game.JobId
 -- Target version for old server
 local target_version = 1681
 local mutation_wanted = "Mega"
-local job_id_teleport = "ece4c226-2d7d-493d-b204-d7295051b687" -- put your job id (make sure the server is not full dawg)
-local job_id_teleport_support = true -- make it true if you want job id support
+local job_id_teleport = "" -- put your job id (make sure the server is not full dawg)
+local job_id_teleport_support = false -- make it true if you want job id support
 
 local function getPlaceVersion()
     local placeVersion = "Unknown"
